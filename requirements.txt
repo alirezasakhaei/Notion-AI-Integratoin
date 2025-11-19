@@ -1,0 +1,9 @@
+# Core dependencies
+notion-client>=2.7.0
+python-dotenv>=1.2.0
+
+# LangChain and AI
+langchain>=1.0.7
+langchain-core>=1.0.5
+langchain-openai>=1.0.3
+langgraph>=1.0.3
